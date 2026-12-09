@@ -1,0 +1,19 @@
+{
+    "name": "manuelpatarroyo/ejercicio2-autoload",
+    "description": "Ejercicio2 Autoload",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Manuel",
+            "email": "M.patarroyo.19@gmail.com"
+        }
+    ],
+    "require": {},
+     "autoload":{
+        "psr-4":{
+            "Controllers\\": "src/Controllers/",
+            "Models\\": "src/Models/",
+            "Views\\": "src/Views/"
+        }
+    }
+}
